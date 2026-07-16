@@ -1,4 +1,4 @@
-// swift-tools-version:5.2
+// swift-tools-version:5.7
 
 //
 //  Package.Swift
@@ -24,6 +24,12 @@ import PackageDescription
 
 let package = Package(
         name: "Starscream",
+        platforms: [
+            .iOS(.v13),
+            .macOS(.v10_15),
+            .watchOS(.v9),
+            .tvOS(.v13)
+        ],
         products: [
             .library(name: "Starscream", targets: ["Starscream"])
         ],
